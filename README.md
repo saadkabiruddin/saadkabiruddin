@@ -34,14 +34,6 @@ My technical interests include embedded and wireless firmware security, network 
 
 ## Selected Projects
 
-### Replay Lock — Replay Protection as a Protocol-State Problem Across Restarts
-
-Compared unprotected, RAM-counter, and persistent-counter receivers under replay, modification, and restart scenarios. Identified that a RAM-held replay counter resets on restart, allowing previously captured messages to be accepted again when the receiver returns to an earlier state.
-
-- Only persistent counters rejected replay after restart in all 20 host trials.
-- Python and ESP32 firmware agreed on all 49 test inputs.
-- Hardware validation is pending.
-
 ### ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers
 
 Built an MQTT attack proxy that injects bias, ramp, and forged messages into a simulated control loop, alongside a C# temperature-control simulation and local MQTT broker.
@@ -50,6 +42,21 @@ Built an MQTT attack proxy that injects bias, ramp, and forged messages into a s
 - Evaluated four defense configurations across seven scenarios.
 - Combined defenses detected bias, ramp, and forgery within 0.2 seconds in preliminary host-based trials.
 
+### Replay Lock — Replay Protection as a Protocol-State Problem Across Restarts
+
+Compared unprotected, RAM-counter, and persistent-counter receivers under replay, modification, and restart scenarios. Identified that a RAM-held replay counter resets on restart, allowing previously captured messages to be accepted again when the receiver returns to an earlier state.
+
+- Only persistent counters rejected replay after restart in all 20 host trials.
+- Python and ESP32 firmware agreed on all 49 test inputs.
+- Hardware validation is pending.
+
+### LLM Agent Security Gateway — AgentGuard
+
+Built an ASP.NET Core gateway for an Ollama banking agent, with role, scope, and provenance checks, deny-by-default policies, and audit logging.
+
+- In a simulated benchmark, blocked 8 of 8 unauthorized calls, compared with 3 of 8 using role-only checks.
+- Allowed all 3 legitimate calls.
+  
 ### ESP32 FreeRTOS Priority Inversion Experiment
 
 Built a C and ESP-IDF experiment in Wokwi to study priority inversion under task interference.
@@ -65,12 +72,6 @@ Built a C# Roslyn analyzer for ASP.NET Core Web APIs to detect SQL command text 
 - Detected 2 of 2 planted SQL injection cases.
 - Produced no warnings on three parameterized-query controls in a banking API benchmark.
 
-### LLM Agent Security Gateway — AgentGuard
-
-Built an ASP.NET Core gateway for an Ollama banking agent, with role, scope, and provenance checks, deny-by-default policies, and audit logging.
-
-- In a simulated benchmark, blocked 8 of 8 unauthorized calls, compared with 3 of 8 using role-only checks.
-- Allowed all 3 legitimate calls.
 
 ### ML Backdoor Security Lab
 
