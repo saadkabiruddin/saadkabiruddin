@@ -42,7 +42,7 @@ Compared unprotected, RAM-counter, and persistent-counter receivers under replay
 - Python and ESP32 firmware agreed on all 49 test inputs.
 - Hardware validation is pending.
 
-### LoopShield — Sensor Spoofing Detection for Networked Control Systems
+### ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers
 
 Built an MQTT attack proxy that injects bias, ramp, and forged messages into a simulated control loop, alongside a C# temperature-control simulation and local MQTT broker.
 
