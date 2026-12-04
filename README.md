@@ -1,6 +1,6 @@
 # Hi, I'm Saad Kabir Uddin 👋
 
-**Software Engineer | Embedded and Cyber-Physical Systems Security | Network and Protocol Security**
+**Software Engineer | Independent Researcher**
 
 I’m a software engineer at The Dhaka Mercantile Co-operative Bank Ltd., where I build and support enterprise financial systems. My work includes backend services, secure access controls, data reconciliation, case management, and integrations.
 
