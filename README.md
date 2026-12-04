@@ -1,6 +1,6 @@
 # Hi, I'm Saad Kabir Uddin 👋
 
-**Software Engineer | Embedded and Cyber-Physical Systems Security | Protocol and AI Security**
+**Software Engineer | Embedded and Cyber-Physical Systems Security | Network and Protocol Security**
 
 I’m a software engineer at The Dhaka Mercantile Co-operative Bank Ltd., where I build and support enterprise financial systems. My work includes backend services, secure access controls, data reconciliation, case management, and integrations.
 
@@ -14,11 +14,12 @@ Embedded and Cyber-Physical Systems Security · Network and Protocol Security ·
 
 ### [ResiliLoop](https://github.com/saadkabiruddin/resililoop): Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers
 
-Built an MQTT attack proxy that injects bias, ramp, and forged messages into a simulated control loop, alongside a C# temperature-control simulation and local MQTT broker. A [paper draft](https://github.com/saadkabiruddin/resililoop/blob/main/paper/resililoop.pdf) is in the repository.
+Built an MQTT attack proxy that injects bias, ramp, and forged messages into a simulated control loop, alongside a C# temperature-control simulation and local MQTT broker. Preprint: [arXiv:2612.00413](https://arxiv.org/abs/2612.00413).
 
 - Implemented portable C defenses using HMAC authentication, replay protection, a model observer, and CUSUM.
 - Evaluated four defense configurations across seven scenarios.
 - Combined defenses detected bias, ramp, and forgery within 0.2 seconds in preliminary host-based trials.
+- Replay was detected but not mitigated: the temperature still deviated about 9 °C during an ambient drop.
 
 ### [Replay Lock](https://github.com/saadkabiruddin/replay-lock): Replay Protection as a Protocol-State Problem Across Restarts
 
@@ -28,9 +29,9 @@ Compared unprotected, RAM-counter, and persistent-counter receivers under replay
 - Python and ESP32 firmware agreed on all 49 test inputs.
 - Hardware validation is pending.
 
-### [NASReplayLab](https://github.com/saadkabiruddin/NASReplayLab): LTE Attach and NAS Replay Analysis
+### [NASReplayLab](https://github.com/saadkabiruddin/NASReplayLab): Downlink NAS Replay Protection in the srsRAN 4G UE
 
-Built a software-only LTE testbed with srsRAN 4G and ZeroMQ to study how a UE handles duplicate NAS messages.
+Built a software-only LTE testbed with srsRAN 4G and ZeroMQ to study how a UE handles duplicate NAS messages. Preprint: [arXiv:2612.05449](https://arxiv.org/abs/2612.05449).
 
 - Extracted and visualized the normal LTE attach sequence from S1AP captures with Python and TShark.
 - A duplicated integrity-protected EMM Information message passed integrity verification twice and its handler ran twice.
@@ -45,7 +46,7 @@ Built a C and ESP-IDF experiment in Wokwi to study priority inversion under task
 - Deadline misses dropped from 95/95 to 0/95 in the simulation.
 - Hardware validation is pending.
 
-### [AgentGuard](https://github.com/saadkabiruddin/LlmAgentSecurityGateway): LLM Agent Security Gateway
+### [AgentGuard](https://github.com/saadkabiruddin/AgentGuard): LLM Agent Security Gateway
 
 Built an ASP.NET Core gateway for an Ollama banking agent, with role, scope, and provenance checks, deny-by-default policies, and audit logging.
 
@@ -84,6 +85,8 @@ Researched iris recognition in less cooperative environments, including blur, of
 
 ## Publications
 
+- Uddin, Saad Kabir, and Raihan Islam Arnob. “NASReplayLab: An Experimental Analysis of Downlink NAS Replay Protection in the srsRAN 4G UE.” [arXiv:2612.05449](https://arxiv.org/abs/2612.05449) [cs.CR], 2026. Preprint.
+- Uddin, Saad Kabir, and Raihan Islam Arnob. “ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers.” [arXiv:2612.00413](https://arxiv.org/abs/2612.00413) [cs.CR], 2026. Preprint.
 - Uddin, Saad Kabir, and Sim Hiew Moi. “Improving the Methods of Iris Recognition in Less Cooperative Environments.” *UTM Computing Proceedings: Innovations in Computing Technology and Applications*, vol. 6, 2024, pp. 71–76.
 - Yong, Pang Yee, Saad Kabir Uddin, and Sim Hiew Moi. “Enhancing Iris Recognition in Less Cooperative Environments.” In *Frontiers in Image Processing and Computer Vision*, chapter 4, pp. 47–60. UTM Press, 2025.
 - Das, Deepro, Saad Kabir Uddin, Mohammad Alauddin, Bornali Sarker, and Thasnim Akhter. “Explainable and CPU-Efficient Brain Tumor Classification from MRI Using Two-Phase EfficientNetB3 Fine-Tuning.” [arXiv:2611.24440](https://arxiv.org/abs/2611.24440) [cs.CV], 2026. Preprint.
