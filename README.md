@@ -21,14 +21,6 @@ Built an MQTT attack proxy that injects bias, ramp, and forged messages into a s
 - Combined defenses detected bias, ramp, and forgery within 0.2 seconds in preliminary host-based trials.
 - Replay was detected but not mitigated: the temperature still deviated about 9 °C during an ambient drop.
 
-### [Replay Lock](https://github.com/saadkabiruddin/replay-lock): Replay Protection as a Protocol-State Problem Across Restarts
-
-Compared unprotected, RAM-counter, and persistent-counter receivers under replay, modification, and restart scenarios. A RAM-held replay counter resets on restart, so previously captured messages are accepted again.
-
-- Only persistent counters rejected replay after restart in all 20 host trials.
-- Python and ESP32 firmware agreed on all 49 test inputs.
-- Hardware validation is pending.
-
 ### [NASReplayLab](https://github.com/saadkabiruddin/NASReplayLab): Downlink NAS Replay Protection in the srsRAN 4G UE
 
 Built a software-only LTE testbed with srsRAN 4G and ZeroMQ to study how a UE handles duplicate NAS messages. Preprint: [arXiv:2612.05449](https://arxiv.org/abs/2612.05449).
@@ -37,6 +29,14 @@ Built a software-only LTE testbed with srsRAN 4G and ZeroMQ to study how a UE ha
 - A duplicated integrity-protected EMM Information message passed integrity verification twice and its handler ran twice.
 - The same message replayed into a new session failed integrity verification and was dropped.
 - Observations apply to the tested srsRAN build and configuration.
+
+### [Replay Lock](https://github.com/saadkabiruddin/replay-lock): Replay Protection as a Protocol-State Problem Across Restarts
+
+Compared unprotected, RAM-counter, and persistent-counter receivers under replay, modification, and restart scenarios. A RAM-held replay counter resets on restart, so previously captured messages are accepted again.
+
+- Only persistent counters rejected replay after restart in all 20 host trials.
+- Python and ESP32 firmware agreed on all 49 test inputs.
+- Hardware validation is pending.
 
 ### [ESP32 FreeRTOS Priority Inversion Experiment](https://github.com/saadkabiruddin/esp32-freertos-realtime)
 
