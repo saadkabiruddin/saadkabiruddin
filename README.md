@@ -87,9 +87,11 @@ Researched iris recognition in less cooperative environments, including blur, of
 
 - Uddin, Saad Kabir, and Raihan Islam Arnob. “NASReplayLab: An Experimental Analysis of Downlink NAS Replay Protection in the srsRAN 4G UE.” [arXiv:2612.05449](https://arxiv.org/abs/2612.05449) [cs.CR], 2026. Preprint.
 - Uddin, Saad Kabir, and Raihan Islam Arnob. “ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers.” [arXiv:2612.00413](https://arxiv.org/abs/2612.00413) [cs.CR], 2026. Preprint.
-- Uddin, Saad Kabir, and Sim Hiew Moi. “Improving the Methods of Iris Recognition in Less Cooperative Environments.” *UTM Computing Proceedings: Innovations in Computing Technology and Applications*, vol. 6, 2024, pp. 71–76.
-- Yong, Pang Yee, Saad Kabir Uddin, and Sim Hiew Moi. “Enhancing Iris Recognition in Less Cooperative Environments.” In *Frontiers in Image Processing and Computer Vision*, chapter 4, pp. 47–60. UTM Press, 2025.
 - Das, Deepro, Saad Kabir Uddin, Mohammad Alauddin, Bornali Sarker, and Thasnim Akhter. “Explainable and CPU-Efficient Brain Tumor Classification from MRI Using Two-Phase EfficientNetB3 Fine-Tuning.” [arXiv:2611.24440](https://arxiv.org/abs/2611.24440) [cs.CV], 2026. Preprint.
+- Yong, Pang Yee, Saad Kabir Uddin, and Sim Hiew Moi. “Enhancing Iris Recognition in Less Cooperative Environments.” In *Frontiers in Image Processing and Computer Vision*, chapter 4, pp. 47–60. UTM Press, 2025.
+- Uddin, Saad Kabir, and Sim Hiew Moi. “Improving the Methods of Iris Recognition in Less Cooperative Environments.” *UTM Computing Proceedings: Innovations in Computing Technology and Applications*, vol. 6, 2024, pp. 71–76.
+  
+
 
 ## Professional Experience
 
